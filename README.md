@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Revamp Agent
 
 **A document Q&A agent with verified citations.**
@@ -193,3 +194,7 @@ revamp-agent/
 - A persistent vector DB (FAISS/Chroma) and a cross-encoder re-ranker.
 - An NLI-based "does this passage actually support the claim?" check.
 - Multi-hop questions that need several passages combined.
+=======
+# ai-agent
+Research agent
+>>>>>>> 541a6602533af1fb650b6d06aa1d4d457ea6f4ac
