@@ -1,0 +1,12 @@
+# Sample question set for the Helios Renewables knowledge base.
+# Lines starting with # are ignored. The last two are deliberately OUT OF SCOPE
+# to demonstrate the agent honestly saying the answer is not in the sources.
+What does Helios Renewables do, and where is it headquartered?
+Who founded Helios Renewables and when?
+What products and services does the company offer?
+What was the company's largest single rooftop installation?
+How many people does Helios employ, and in which functions?
+What are the company's sustainability targets?
+Who is the CFO and when did they join?
+What is the CEO's annual salary?
+What is the wifi password at the Valencia monitoring centre?
